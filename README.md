@@ -1,3 +1,3 @@
 # Test
-Repository for practice
-/nThis is my first github repository
+Repository for practice\
+This is my first github repository
